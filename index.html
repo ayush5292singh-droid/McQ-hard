@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ICSE Class 8 Tough Maths MCQ Test</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background:#ececec;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+}
+
+.question{
+    background:white;
+    padding:18px;
+    margin:18px 0;
+    border-radius:12px;
+    box-shadow:0 0 6px gray;
+}
+
+.correct{
+    border:3px solid green;
+}
+
+.wrong{
+    border:3px solid red;
+}
+
+button{
+    display:block;
+    margin:30px auto;
+    padding:15px 35px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    background:#007bff;
+    color:white;
+    cursor:pointer;
+}
+
+#result{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    font-size:22px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>ICSE Class 8 Tough Maths MCQ Test</h1>
+<h2 style="text-align:center;">40 Tough Questions</h2>
+<h3 style="text-align:center;">(Use Notebook for Solving)</h3>
+
+<form id="quizForm"></form>
+
+<button type="button" onclick="submitQuiz()">Submit Test</button>
+
+<div id="result"></div>
+
+<script>
+
+const questions = [
+
+{
+q:"1. Simplify: (2⁵ × 2³ ÷ 2⁴) + 3²",
+o:["25","17","13","41"],
+a:"17"
+},
+
+{
+q:"2. Evaluate: (5² - 3²) × 2",
+o:["16","32","28","18"],
+a:"32"
+},
+
+{
+q:"3. Simplify: (3³ + 2⁴) ÷ (5 - 2)",
+o:["13","15","17","11"],
+a:"43"
+},
+
+{
+q:"4. Evaluate: (7² - 4²) + (2³)",
+o:["41","57","33","29"],
+a:"41"
+},
+
+{
+q:"5. Simplify: (9² ÷ 3²) + 5³",
+o:["134","125","116","136"],
+a:"134"
+},
+
+{
+q:"6. Evaluate: (2/3 + 5/6 - 1/2)",
+o:["1","2/3","5/3","4/3"],
+a:"1"
+},
+
+{
+q:"7. Simplify: (7/8 × 16/21)",
+o:["2/3","4/3","8/21","7/21"],
+a:"2/3"
+},
+
+{
+q:"8. Evaluate: (5/9 ÷ 10/27)",
+o:["3/2","5/2","2/3","4/5"],
+a:"3/2"
+},
+
+{
+q:"9. Simplify: (4² + 3³) - (5² - 2³)",
+o:["26","28","30","24"],
+a:"26"
+},
+
+{
+q:"10. Evaluate: (12² - 8²) ÷ 5",
+o:["14","16","18","20"],
+a:"16"
+},
+
+{
+q:"11. Simplify: [(2³ × 3²) + (4²)]",
+o:["88","72","64","80"],
+a:"88"
+},
+
+{
+q:"12. Evaluate: (6³ ÷ 3³) + (10² ÷ 5²)",
+o:["12","10","8","14"],
+a:"12"
+},
+
+{
+q:"13. Simplify: (15² - 9²)",
+o:["144","196","125","225"],
+a:"144"
+},
+
+{
+q:"14. Evaluate: cube root of (8³ + 19)",
+o:["5","3","9","None"],
+a:"None"
+},
+
+{
+q:"15. Simplify: (3/4 + 5/8 - 1/2)",
+o:["7/8","5/8","9/8","1"],
+a:"7/8"
+},
+
+{
+q:"16. Evaluate: [(5/6 × 9/10) ÷ 3/5]",
+o:["3/2","5/4","4/3","1"],
+a:"5/4"
+},
+
+{
+q:"17. Simplify: (2⁶ ÷ 2³) × 5",
+o:["20","30","40","50"],
+a:"40"
+},
+
+{
+q:"18. Evaluate: (11² + 9²) ÷ 2",
+o:["101","100","99","102"],
+a:"101"
+},
+
+{
+q:"19. Simplify: (17² - 8²)",
+o:["225","235","215","245"],
+a:"225"
+},
+
+{
+q:"20. Evaluate: (2³ × 3³) ÷ (6²)",
+o:["6","9","12","18"],
+a:"6"
+},
+
+{
+q:"21. If A={2,4,6,8} and B={1,2,3,4,5}, then A∩B=?",
+o:["{2,4}","{6,8}","{1,3,5}","{}"],
+a:"{2,4}"
+},
+
+{
+q:"22. If A={1,2,3} and B={3,4,5}, then number of elements in A∪B=?",
+o:["4","5","6","3"],
+a:"5"
+},
+
+{
+q:"23. Number of subsets of {a,b,c,d} is:",
+o:["8","16","4","32"],
+a:"16"
+},
+
+{
+q:"24. Simplify: (25² - 15²) ÷ 20",
+o:["20","25","30","40"],
+a:"20"
+},
+
+{
+q:"25. Evaluate: (2⁴ + 3⁴)",
+o:["97","95","81","91"],
+a:"97"
+},
+
+{
+q:"26. Simplify: (4/5 + 7/10 - 3/2)",
+o:["0","1/5","2/5","3/5"],
+a:"0"
+},
+
+{
+q:"27. Evaluate: (9³ ÷ 3⁴)",
+o:["3","9","27","81"],
+a:"3"
+},
+
+{
+q:"28. Simplify: [(6² - 4²) + (5³ ÷ 5²)]",
+o:["25","27","29","21"],
+a:"25"
+},
+
+{
+q:"29. Evaluate: reciprocal of (-15/8)",
+o:["8/15","-8/15","15/8","-15/8"],
+a:"-8/15"
+},
+
+{
+q:"30. Simplify: (49½ + 64½ + 81½)",
+o:["24","22","26","28"],
+a:"24"
+},
+
+{
+q:"31. Evaluate: (13² - 12²)",
+o:["25","13","1","36"],
+a:"25"
+},
+
+{
+q:"32. Simplify: (2⁵ - 3²) + 10",
+o:["33","35","31","29"],
+a:"33"
+},
+
+{
+q:"33. Evaluate: [(7² + 24²)]½",
+o:["25","23","26","24"],
+a:"25"
+},
+
+{
+q:"34. Simplify: (5/12 + 7/18)",
+o:["29/36","31/36","1","7/9"],
+a:"29/36"
+},
+
+{
+q:"35. Evaluate: (1000)⅓ + (64)½",
+o:["18","16","20","14"],
+a:"18"
+},
+
+{
+q:"36. Simplify: (14² - 6²) ÷ 4",
+o:["40","42","38","36"],
+a:"40"
+},
+
+{
+q:"37. Evaluate: (3² × 4² × 5²)",
+o:["3600","900","1800","7200"],
+a:"3600"
+},
+
+{
+q:"38. Simplify: (8³ ÷ 2⁵)",
+o:["8","16","32","64"],
+a:"16"
+},
+
+{
+q:"39. Evaluate: (1 - 2/3 + 5/9)",
+o:["8/9","7/9","5/9","1"],
+a:"8/9"
+},
+
+{
+q:"40. Simplify: [(15² - 5²) ÷ (2³ × 5)]",
+o:["5","4","6","8"],
+a:"5"
+}
+
+];
+
+const form=document.getElementById("quizForm");
+
+questions.forEach((item,index)=>{
+
+let div=document.createElement("div");
+div.className="question";
+div.id="q"+index;
+
+let html=`<p><b>${item.q}</b></p>`;
+
+item.o.forEach(option=>{
+
+html += `
+<label>
+<input type="radio" name="q${index}" value="${option}">
+${option}
+</label><br>
+`;
+
+});
+
+div.innerHTML=html;
+form.appendChild(div);
+
+});
+
+function submitQuiz(){
+
+let score=0;
+
+questions.forEach((item,index)=>{
+
+let selected=document.querySelector(`input[name="q${index}"]:checked`);
+let box=document.getElementById("q"+index);
+
+box.classList.remove("correct","wrong");
+
+if(selected){
+
+if(selected.value===item.a){
+
+score++;
+box.classList.add("correct");
+
+}
+else{
+
+box.classList.add("wrong");
+
+}
+
+}
+else{
+
+box.classList.add("wrong");
+
+}
+
+});
+
+let percentage=((score/40)*100).toFixed(2);
+
+document.getElementById("result").innerHTML=`
+<h2>Result</h2>
+<p><b>Total Marks:</b> ${score}/40</p>
+<p><b>Percentage:</b> ${percentage}%</p>
+<p>🟢 Green = Correct | 🔴 Red = Wrong</p>
+`;
+
+window.scrollTo(0,document.body.scrollHeight);
+
+}
+
+</script>
+
+</body>
+</html>
